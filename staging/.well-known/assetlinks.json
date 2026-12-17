@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.luuppoint.app.staging",
+    "sha256_cert_fingerprints": ["A7:08:60:72:CA:22:D8:B0:83:D6:7F:4F:CD:46:36:3B:A6:08:68:8E:82:87:56:39:B5:35:05:2B:EF:0F:6A:21"]
+  }
+}]
