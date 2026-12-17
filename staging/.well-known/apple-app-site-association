@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["83JSN2W2U7.com.luuppoint.app.staging"],
+      "components": [{"/": "/festival/*"}]
+    }]
+  }
+}
